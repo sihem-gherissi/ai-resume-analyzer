@@ -23,3 +23,8 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/ghsihem228-ship-it/ai-resume-analyzer.git
+```
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
